@@ -23,7 +23,7 @@ Any workflow running more than 200 tasks per month achieves a positive ROI when 
 ```json
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-20T04:31:30.620684+00:00",
+  "generated_at": "2026-12-20T11:52:57.146794+00:00",
   "source": "AI FinOps Cost Oracle Automated Multi-Cloud Engine",
   "base_currency": "USD",
   "eur_usd_rate": 1.08,
